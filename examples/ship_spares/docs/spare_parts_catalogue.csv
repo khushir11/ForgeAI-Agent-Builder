@@ -1,0 +1,25 @@
+part_number,description,category,supplier_code,unit_price_usd,lead_time_days,stock_on_hand,min_stock,unit,oem_only
+NMP-1104,Fuel Injection Valve FIV-6L32,Auxiliary engine,NMP,1850.00,21,5,2,pcs,yes
+NMP-1105,Fuel Injection Pump Plunger 6L32,Auxiliary engine,NMP,2420.00,28,6,2,pcs,yes
+NMP-2210,Cylinder Liner Seal Kit S50MC-C,Main engine,NMP,640.00,14,1,2,set,yes
+NMP-2215,Piston Ring Set S50MC-C,Main engine,NMP,3150.00,35,5,2,set,yes
+NMP-2230,Exhaust Valve Spindle S50MC-C,Main engine,NMP,7800.00,42,8,2,pcs,yes
+NMP-2241,Turbocharger Nozzle Ring TCA55,Main engine,NMP,9400.00,56,0,2,pcs,yes
+GSS-3050,Centrifugal Pump Mechanical Seal 35mm,Pumps,GSS,385.00,5,6,4,pcs,no
+GSS-3051,Pump Impeller Bronze 250mm,Pumps,GSS,1120.00,10,1,2,pcs,no
+GSS-3060,Gate Valve DN100 PN16,Valves,GSS,455.00,7,1,4,pcs,no
+GSS-3061,Butterfly Valve DN150 Wafer,Valves,GSS,520.00,7,0,2,pcs,no
+GSS-4120,Fuel Oil Filter Element 25 micron,Filters,GSS,210.00,3,3,2,pcs,no
+GSS-4125,Lube Oil Filter Element 10 micron,Filters,GSS,185.00,3,9,4,pcs,no
+GSS-4130,Sea Water Strainer Basket DN200,Filters,GSS,330.00,6,0,2,pcs,no
+SHM-5402,Purifier Bowl Disc Stack MOPX207,Purifiers,SHM,2650.00,30,0,2,pcs,no
+SHM-5410,Purifier Gear Wheel Set MOPX207,Purifiers,SHM,980.00,30,4,4,set,no
+SHM-6110,Hydraulic Motor Mooring Winch HMW-30,Deck machinery,SHM,5600.00,45,2,2,pcs,no
+SHM-6120,Hydraulic Hose Assembly 1in 3m,Deck machinery,SHM,95.00,20,9,3,pcs,no
+SHM-6130,Windlass Brake Lining Set,Deck machinery,SHM,740.00,25,8,2,set,no
+KME-7015,Electric Motor 15kW IE3 440V,Electrical,KME,1980.00,12,1,2,pcs,no
+KME-7022,Contactor 95A 440V Coil,Electrical,KME,165.00,4,5,2,pcs,no
+KME-7030,Circuit Breaker MCCB 250A,Electrical,KME,610.00,9,8,2,pcs,no
+KME-7302,Air Compressor Valve Kit HL2/77,Compressors,KME,720.00,10,9,2,set,no
+KME-7310,Air Compressor Piston Ring Set HL2/77,Compressors,KME,410.00,10,9,2,set,no
+KME-7400,Pump Reconditioning Service (per pump),Services,KME,850.00,15,7,4,pcs,no

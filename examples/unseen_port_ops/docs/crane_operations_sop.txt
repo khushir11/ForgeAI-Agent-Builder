@@ -1,0 +1,30 @@
+Harbourline Container Terminal - STS Crane Operations SOP
+=========================================================
+
+1. Scope
+--------
+This SOP covers ship-to-shore (STS) container gantry cranes at Berth 4 and Berth 5 of the Harbourline Container Terminal, Visakhapatnam. It applies to crane operators, signallers (banksmen) and shift supervisors.
+
+2. Wind Limits
+--------------
+Crane operations must stop when the sustained wind speed at boom height exceeds 20 m/s (72 km/h) or gusts exceed 25 m/s (90 km/h). Above 20 m/s the boom must be raised and the crane parked and secured with storm pins and tie-downs. When the forecast predicts winds above 15 m/s, the shift supervisor must brief operators at the start of shift.
+
+3. Visibility and Rain
+----------------------
+Operations are suspended when visibility at the quay falls below 100 metres. In heavy rain above 20 mm per hour, the supervisor decides whether to continue; lashing teams must not work on deck during lightning.
+
+4. Pre-operational Checks
+-------------------------
+Before each shift the operator must test the emergency stop, the anti-collision system, the hoist limit switches and the spreader twistlock indicators, and record results in the crane logbook. A crane with a failed emergency stop must not be used.
+
+5. Shift and Rest
+-----------------
+A crane operator may operate for a maximum of 4 hours continuously, followed by a break of at least 30 minutes. The maximum shift length is 8 hours of operation within a 12-hour duty period.
+
+6. Lifting Limits
+-----------------
+The safe working load under the spreader is 50 tonnes; under the hook beam it is 65 tonnes. Twin-lift operations are permitted only for two 20-foot containers with a combined weight not exceeding 50 tonnes.
+
+7. Incident Reporting
+---------------------
+Any contact between the spreader and a vessel, container stack or person must be reported to the shift supervisor immediately and entered in the incident system within 2 hours.

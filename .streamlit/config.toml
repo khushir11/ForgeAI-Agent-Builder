@@ -1,0 +1,39 @@
+# ForgeAI dashboard theme. Streamlit reads this when launched from the project root:
+#   streamlit run ui/app.py
+[theme]
+base = "dark"
+primaryColor = "#8B7CF6"
+backgroundColor = "#0E1322"
+secondaryBackgroundColor = "#161C2E"
+textColor = "#E6E9F2"
+linkColor = "#A99DFA"
+borderColor = "#262E45"
+dataframeBorderColor = "#232A40"
+dataframeHeaderBackgroundColor = "#141A2B"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "7px"
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap, -apple-system, 'Segoe UI', system-ui, sans-serif"
+codeFont = "'Geist Mono':https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap, ui-monospace, SFMono-Regular, Menlo, monospace"
+headingFontWeights = [650, 620, 600, 600, 600, 600]
+baseFontSize = 15
+codeFontSize = "12.5px"
+codeBackgroundColor = "#0B1020"
+greenColor = "#3FB68B"
+redColor = "#E5636B"
+orangeColor = "#E0A84A"
+blueColor = "#5B8DEF"
+violetColor = "#8B7CF6"
+chartCategoricalColors = ["#8B7CF6", "#42A5C2", "#E0A84A", "#E5636B", "#3FB68B"]
+
+[theme.sidebar]
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#141A2B"
+borderColor = "#1E2539"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
